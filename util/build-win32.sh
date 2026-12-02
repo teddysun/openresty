@@ -2,7 +2,7 @@
 
 PCRE=pcre2-10.49
 ZLIB=zlib-1.4
-OPENSSL=openssl-3.5.9
+OPENSSL=openssl-3.5.10
 JOBS=12
 
 if [ ! -f ../$OPENSSL.tar.gz ]; then curl -Lo ../$OPENSSL.tar.gz https://github.com/openssl/openssl/releases/download/$OPENSSL/$OPENSSL.tar.gz; fi
